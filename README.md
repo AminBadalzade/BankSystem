@@ -39,8 +39,3 @@ All relationships are enforced using **foreign keys**.
 - Optimized performance using indexes  
 - Transaction-safe operations with rollback support  
 
-
-
-Customer information with city details.
-```sql
-SELECT * FROM Customer_data;
